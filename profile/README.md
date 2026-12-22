@@ -1,17 +1,14 @@
-# NotFound
+# Deploy200
 
 Desarrollo web con IA, en español. Webs a medida hechas con Claude Code, guías
 paso a paso y el material que uso cada día, listo para copiar.
 
-- **Web:** [notfound404.es](https://www.notfound404.es/es?utm_source=github&utm_medium=referral&utm_campaign=perfil)
-- **Guías:** [notfound404.es/es/productos](https://www.notfound404.es/es/productos?utm_source=github&utm_medium=referral&utm_campaign=perfil)
-- **Blog:** [notfound404.es/es/blog](https://www.notfound404.es/es/blog?utm_source=github&utm_medium=referral&utm_campaign=perfil)
-- **¿Necesitas una web?** [Pide presupuesto](https://www.notfound404.es/es/presupuesto?utm_source=github&utm_medium=referral&utm_campaign=perfil)
+- **Web:** [deploy200.com](https://deploy200.com/?utm_source=github&utm_medium=referral&utm_campaign=perfil)
+- **Guías:** [deploy200.com/productos](https://deploy200.com/productos/?utm_source=github&utm_medium=referral&utm_campaign=perfil)
+- **Blog:** [deploy200.com/blog](https://deploy200.com/blog/?utm_source=github&utm_medium=referral&utm_campaign=perfil)
+- **¿Necesitas una web?** [Pide presupuesto](https://deploy200.com/?utm_source=github&utm_medium=referral&utm_campaign=perfil#presupuesto)
 
 ## Repos
 
-- [**recursos-ia-en-espanol**](https://github.com/notfound404es/recursos-ia-en-espanol): comandos, prompts, skills y configuraciones para Claude Code, Codex, MCPs, ChatGPT, Gemini e IA local.
-
-## Redes
-
-[TikTok](https://www.tiktok.com/@notfound404.es) · [Instagram](https://www.instagram.com/notfound404.es)
+- [**recursos-ia-en-espanol**](https://github.com/deploy200/recursos-ia-en-espanol): comandos, prompts, skills y configuraciones para Claude Code, Codex, MCPs, ChatGPT, Gemini e IA local.
+- [**deploy200-security-audit**](https://github.com/deploy200/deploy200-security-audit): skill de seguridad para Claude Code y Codex. Revisa dependencias, claves filtradas, código y configuración sin tocar tu proyecto.
